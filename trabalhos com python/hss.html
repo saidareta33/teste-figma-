@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Figma UI Concept</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar-left">
+
+            <div class="logo-area">
+                <div class="logo-circle"></div>
+                <div>
+                    <h2>NextDesign</h2>
+                    <p>Creative Workspace</p>
+                </div>
+            </div>
+
+            <div class="menu-group">
+                <span class="menu-title">Workspace</span>
+
+                <button class="menu-item active">
+                    <span>🏠</span>
+                    Home
+                </button>
+
+                <button class="menu-item">
+                    <span>📁</span>
+                    Projects
+                </button>
+
+                <button class="menu-item">
+                    <span>🎨</span>
+                    Assets
+                </button>
+
+                <button class="menu-item">
+                    <span>📐</span>
+                    Prototypes
+                </button>
+
+                <button class="menu-item">
+                    <span>⚙️</span>
+                    Settings
+                </button>
+            </div>
+
+            <div class="menu-group">
+                <span class="menu-title">Recent Files</span>
+
+                <div class="recent-card">
+                    <div class="recent-icon purple"></div>
+                    <div>
+                        <h4>Mobile App</h4>
+                        <p>Updated 2h ago</p>
+                    </div>
+                </div>
+
+                <div class="recent-card">
+                    <div class="recent-icon blue"></div>
+                    <div>
+                        <h4>Dashboard UI</h4>
+                        <p>Updated yesterday</p>
+                    </div>
+                </div>
+
+                <div class="recent-card">
+                    <div class="recent-icon pink"></div>
+                    <div>
+                        <h4>Landing Page</h4>
+                        <p>Updated 3d ago</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="search-box">
+                    <input type="text" placeholder="Search projects, files or layers...">
+                </div>
+
+                <div class="topbar-actions">
+                    <button class="glass-btn">Share</button>
+                    <button class="glass-btn">Export</button>
+
+                    <div class="profile">
+                        <img src="https://i.pravatar.cc/100" alt="profile">
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- HERO -->
+            <section class="hero-panel">
+
+                <div class="hero-content">
+                    <span class="hero-tag">iOS 26 Inspired UI</span>
+
+                    <h1>
+                        Design without limits.
+                        <br>
+                        Build modern experiences.
+                    </h1>
+
+                    <p>
+                        Uma interface moderna inspirada no Figma e nas animações translúcidas do ecossistema iOS.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button class="primary-btn">Open Workspace</button>
+                        <button class="secondary-btn">Watch Preview</button>
+                    </div>
+                </div>
+
+                <div class="hero-preview">
+
+                    <div class="floating-window large-window">
+                        <div class="window-header">
+                            <div class="dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+
+                        <div class="window-content">
+
+                            <div class="gradient-card"></div>
+
+                            <div class="mini-grid">
+                                <div class="mini-box"></div>
+                                <div class="mini-box"></div>
+                                <div class="mini-box"></div>
+                                <div class="mini-box"></div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="floating-window small-window">
+                        <div class="analytics-circle">
+                            <div class="inner-circle"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CARDS -->
+            <section class="dashboard-grid">
+
+                <div class="dashboard-card large-card">
+                    <div class="card-header">
+                        <h3>Live Collaboration</h3>
+                        <span class="status online"></span>
+                    </div>
+
+                    <p>
+                        Collaborate with your entire team in real-time with dynamic layers and shared assets.
+                    </p>
+
+                    <div class="team-stack">
+                        <img src="https://i.pravatar.cc/50?img=11">
+                        <img src="https://i.pravatar.cc/50?img=22">
+                        <img src="https://i.pravatar.cc/50?img=33">
+                        <img src="https://i.pravatar.cc/50?img=44">
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Layers</h3>
+
+                    <div class="layer-item">
+                        <span>Rectangle</span>
+                        <span>Visible</span>
+                    </div>
+
+                    <div class="layer-item">
+                        <span>Navbar</span>
+                        <span>Locked</span>
+                    </div>
+
+                    <div class="layer-item">
+                        <span>Buttons</span>
+                        <span>Visible</span>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Prototype</h3>
+
+                    <div class="prototype-box">
+                        <div class="prototype-screen"></div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card stats-card">
+                    <h3>Performance</h3>
+
+                    <div class="stats-row">
+                        <div>
+                            <span>FPS</span>
+                            <h2>120</h2>
+                        </div>
+
+                        <div>
+                            <span>Latency</span>
+                            <h2>2ms</h2>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- RIGHT PANEL -->
+        <aside class="sidebar-right">
+
+            <div class="panel-card">
+                <h3>Properties</h3>
+
+                <label>Opacity</label>
+                <input type="range">
+
+                <label>Blur</label>
+                <input type="range">
+
+                <label>Border Radius</label>
+                <input type="range">
+            </div>
+
+            <div class="panel-card">
+                <h3>Colors</h3>
+
+                <div class="color-grid">
+                    <div class="color-box c1"></div>
+                    <div class="color-box c2"></div>
+                    <div class="color-box c3"></div>
+                    <div class="color-box c4"></div>
+                    <div class="color-box c5"></div>
+                    <div class="color-box c6"></div>
+                </div>
+            </div>
+
+            <div class="panel-card ai-card">
+                <h3>AI Assistant</h3>
+                <p>
+                    Generate layouts, components and responsive structures instantly.
+                </p>
+
+                <button class="primary-btn full-width">
+                    Generate Design
+                </button>
+            </div>
+
+        </aside>
+
+    </div>
+
+</body>
+
+</html>
